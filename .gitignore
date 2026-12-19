@@ -1,0 +1,58 @@
+# ==========================================================
+# Secrets, Credentials & Private Configs (Never Commit!)
+# ==========================================================
+.env
+.env.*
+*.env
+firmware/config.h
+**/config.h
+**/secrets.h
+*secret*
+*credential*
+*token*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.crt
+*.cer
+id_rsa
+id_ed25519
+*.ppk
+
+# ==========================================================
+# School Word Reports & Duplicate Draft Assets
+# ==========================================================
+*.docx
+*.doc
+~$*.docx
+~$*.xlsx
+docs/aerolab_bw_circuit_diagram.png
+
+# ==========================================================
+# Arduino IDE / PlatformIO / Compiler Build Artifacts
+# ==========================================================
+/build/
+firmware/**/build/
+.pio/
+*.bin
+*.elf
+*.map
+*.hex
+*.o
+*.d
+*.log
+
+# ==========================================================
+# Editor, IDE & Operating System Files
+# ==========================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.tmp
+.DS_Store
+Thumbs.db
+Desktop.ini
