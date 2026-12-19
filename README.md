@@ -115,6 +115,7 @@ All 10 prototype enclosure test cases (`TC-01` to `TC-10`) passed under standalo
 Developed as a team project (`CpE 428: Embedded Systems`, Section `CpE-4102`, Batangas State University).
 
 - **My role:** I handled the complete electronics, dual-ESP32 firmware (`UART2` / `SPI DMA` interrupts and dual storage), offline web dashboard with native Excel export, and full system testing (`TC-01`–`TC-10`), while my teammates designed and built the physical enclosure.
+- **AI tools:** AI assistants (Antigravity) were used for code review, debugging, and documentation drafting. All design decisions, hardware assembly, and testing were done by the team.
 
 ---
 
